@@ -1,5 +1,7 @@
 function round(value) {
-  // rounding logic
+  if (!value) {
+    return 0;
+  }
   return Math.round(value * 100) / 100;
 }
 
